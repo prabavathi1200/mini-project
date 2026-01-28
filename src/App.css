@@ -1,0 +1,42 @@
+body {
+  font-family: Arial;
+}
+
+.box {
+  width: 300px;
+  margin: auto;
+  margin-top: 100px;
+  text-align: center;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0;
+}
+
+.book {
+  border: 1px solid #f12626;
+  margin: 10px;
+  padding: 10px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background: #b30896;
+  color: white;
+  padding: 10px;
+}
+
+.dark {
+  background: #121212;
+  color: white;
+  min-height: 100vh;
+}
+
+.light {
+  background: white;
+  color: black;
+  min-height: 100vh;
+}
